@@ -1,0 +1,8 @@
+﻿  source.c
+C:\Users\Faraz\source\repos\SolarSystem\source.c(333,32): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\SolarSystem\source.c(417,47): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\SolarSystem\source.c(624,39): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\SolarSystem\source.c(724,47): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\SolarSystem\source.c(726,65): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Faraz\source\repos\SolarSystem\source.c(750,40): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Solarsystem.vcxproj -> C:\Users\Faraz\source\repos\SolarSystem\x64\Debug\Solarsystem.exe
